@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["spawn_camera","sync_camera_transforms","update_camera_motion","update_camera_zoom","update_mobile_zoom"],"struct":["CameraAnchor","CameraAnchorRes","CameraMotion","CameraParams","CameraPlugin","MainCamera"]};

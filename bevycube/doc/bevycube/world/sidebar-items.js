@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["setup_world"],"mod":["camera","cube","disk","ground","lights","ocean"],"struct":["WorldPlugin"]};

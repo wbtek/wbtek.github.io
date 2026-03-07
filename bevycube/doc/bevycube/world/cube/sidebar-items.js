@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["AnimationType"],"fn":["apply_buoyancy","handle_jump_request","rotate_cube","spawn_rotating_cube","update_jump"],"struct":["CubeParms","JumpData","RotatingCube"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["MenuAction","Need"],"fn":["attach_menu_interaction","setup_ui","spawn_menu_plane","to_local","to_pixel"],"mod":["about_ui","diamonds","instruct_ui","main_ui","ocean_ui","overlay_ui","roundel_ui","show_ui"],"struct":["GlobalSettings","MenuItem","UiPlugin"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["HITBOX_TABLE","MENU_LOCATION"],"fn":["request_view","spawn_ocean_menu","sync_ocean_menu_settings"]};

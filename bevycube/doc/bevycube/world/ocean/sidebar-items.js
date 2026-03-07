@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["apply_camera_repulsion","clamp_edges","generate_points_from_mesh","generate_wireframe_from_mesh","simulate_waves","spawn_ocean","spawn_ocean_fake","swap_and_copy","update_ocean_mesh"],"struct":["Ocean","OceanBuffer"]};

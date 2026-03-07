@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="generator" content="rustdoc"><meta name="description" content="BevyCube"><title>bevycube - Rust</title><script>if(window.location.protocol!=="file:")document.head.insertAdjacentHTML("beforeend","SourceSerif4-Regular-6b053e98.ttf.woff2,FiraSans-Italic-81dc35de.woff2,FiraSans-Regular-0fe48ade.woff2,FiraSans-MediumItalic-ccf7e434.woff2,FiraSans-Medium-e1aa3f0a.woff2,SourceCodePro-Regular-8badfe75.ttf.woff2,SourceCodePro-Semibold-aa29a496.ttf.woff2".split(",").map(f=>`<link rel="preload" as="font" type="font/woff2"href="../static.files/${f}">`).join(""))</script><link rel="stylesheet" href="../static.files/normalize-9960930a.css"><link rel="stylesheet" href="../static.files/rustdoc-ca0dd0c4.css"><meta name="rustdoc-vars" data-root-path="../" data-static-root-path="../static.files/" data-current-crate="bevycube" data-themes="" data-resource-suffix="" data-rustdoc-version="1.93.1 (01f6ddf75 2026-02-11)" data-channel="1.93.1" data-search-js="search-9e2438ea.js" data-stringdex-js="stringdex-a3946164.js" data-settings-js="settings-c38705f0.js" ><script src="../static.files/storage-e2aeef58.js"></script><script defer src="../crates.js"></script><script defer src="../static.files/main-a410ff4d.js"></script><noscript><link rel="stylesheet" href="../static.files/noscript-263c88ec.css"></noscript><link rel="alternate icon" type="image/png" href="../static.files/favicon-32x32-eab170b8.png"><link rel="icon" type="image/svg+xml" href="../static.files/favicon-044be391.svg"></head><body class="rustdoc mod crate"><!--[if lte IE 11]><div class="warning">This old browser is unsupported and will most likely display funky things.</div><![endif]--><rustdoc-topbar><h2><a href="#">Crate bevycube</a></h2></rustdoc-topbar><nav class="sidebar"><div class="sidebar-crate"><h2><a href="../bevycube/index.html">bevycube</a><span class="version">0.1.0</span></h2></div><div class="sidebar-elems"><ul class="block"><li><a id="all-types" href="all.html">All Items</a></li></ul><section id="rustdoc-toc"><h3><a href="#">Sections</a></h3><ul class="block top-toc"><li><a href="#bevycube" title="BevyCube">BevyCube</a><ul><li><a href="#architecture-overview" title="Architecture Overview">Architecture Overview</a></li><li><a href="#navigation" title="Navigation">Navigation</a></li><li><a href="#ocean-physics" title="Ocean Physics">Ocean Physics</a></li><li><a href="#license" title="License">License</a></li></ul></li></ul><h3><a href="#modules">Crate Items</a></h3><ul class="block"><li><a href="#modules" title="Modules">Modules</a></li><li><a href="#structs" title="Structs">Structs</a></li></ul></section><div id="rustdoc-modnav"></div></div></nav><div class="sidebar-resizer" title="Drag to resize sidebar"></div><main><div class="width-limiter"><section id="main-content" class="content"><div class="main-heading"><h1>Crate <span>bevycube</span>&nbsp;<button id="copy-path" title="Copy item path to clipboard">Copy item path</button></h1><rustdoc-toolbar></rustdoc-toolbar><span class="sub-heading"><a class="src" href="../src/bevycube/lib.rs.html#1-99">Source</a> </span></div><details class="toggle top-doc" open><summary class="hideme"><span>Expand description</span></summary><div class="docblock"><h2 id="bevycube"><a class="doc-anchor" href="#bevycube">§</a>BevyCube</h2>
+<p>A 3D real-time rendered graphics demo written in Rust,
+compiles to WASM for web browsers. Uses Bevy 0.18 game engine.</p>
+<h3 id="architecture-overview"><a class="doc-anchor" href="#architecture-overview">§</a>Architecture Overview</h3>
+<ul>
+<li><strong>World Plugin</strong>: 3D objects (cube, disk, ocean, ground)</li>
+<li><strong>Camera Plugin</strong>: Dolly camera with anchor system and history stack</li>
+<li><strong>UI Plugin</strong>: Data-driven menu system with hitbox tables</li>
+<li><strong>Roundel Plugin</strong>: Runtime mipmap stitching for textures</li>
+</ul>
+<h3 id="navigation"><a class="doc-anchor" href="#navigation">§</a>Navigation</h3>
+<p>Menus are navigated using a stack-based camera system.
+Clicking a menu pushes the current camera state; “Back” pops it.</p>
+<h3 id="ocean-physics"><a class="doc-anchor" href="#ocean-physics">§</a>Ocean Physics</h3>
+<p>Grid-based wave simulation with camera water repulsion and buoyancy.
+Displays Solid, Wire, and Points render modes.</p>
+<h3 id="license"><a class="doc-anchor" href="#license">§</a>License</h3><details>
+<summary>Click to expand/collapse full license text</summary>
+<p>MIT License</p>
+<p>Copyright (c) 2026 - WBTek: Greg Slocum <br>
+Division of WhiteBear Family, Inc.</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the “Software”), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</p>
+</details></div></details><h2 id="modules" class="section-header">Modules<a href="#modules" class="anchor">§</a></h2><dl class="item-table"><dt><a class="mod" href="constants/index.html" title="mod bevycube::constants">constants</a></dt><dd>Core data structures and plugins for the application</dd><dt><a class="mod" href="roundel/index.html" title="mod bevycube::roundel">roundel</a></dt><dd>Runtime mipmap stitching for roundel textures</dd><dt><a class="mod" href="ui/index.html" title="mod bevycube::ui">ui</a></dt><dd>Data-driven menu system and UI handling</dd><dt><a class="mod" href="world/index.html" title="mod bevycube::world">world</a></dt><dd>3D world objects, physics, and rendering</dd></dl><h2 id="structs" class="section-header">Structs<a href="#structs" class="anchor">§</a></h2><dl class="item-table"><dt><a class="struct" href="struct.EmbeddedAssetsPlugin.html" title="struct bevycube::EmbeddedAssetsPlugin">Embedded<wbr>Assets<wbr>Plugin</a></dt><dd>Embeds media assets into the binary at compile time
+Removes external file dependencies</dd><dt><a class="struct" href="struct.EntityTable.html" title="struct bevycube::EntityTable">Entity<wbr>Table</a></dt><dd>Keeps entities for easy access across systems
+Reduces code, avoids continuous querying for entities</dd></dl></section></div></main></body></html>

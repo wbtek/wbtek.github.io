@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["HITBOX_TABLE","MENU_LOCATION"],"fn":["spawn_overlay_menu"]};

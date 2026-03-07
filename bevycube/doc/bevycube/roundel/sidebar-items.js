@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["get_roundel_material"],"struct":["RoundelMipmapLoading","RoundelPlugin","StitchedRoundel"]};

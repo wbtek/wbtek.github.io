@@ -1,0 +1,2 @@
+createSrcSidebar('[["bevycube",["",[["ui",[],["about_ui.rs","diamonds.rs","instruct_ui.rs","main_ui.rs","ocean_ui.rs","overlay_ui.rs","roundel_ui.rs","show_ui.rs"]],["world",[],["camera.rs","cube.rs","disk.rs","ground.rs","lights.rs","ocean.rs"]]],["constants.rs","lib.rs","roundel.rs","ui.rs","world.rs"]]]]');
+//{"start":19,"fragment_lengths":[288]}
