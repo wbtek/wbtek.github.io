@@ -29,12 +29,61 @@ SOFTWARE.
     <head>
         <meta charset="utf-8"/>
         <link data-trunk rel="rust" href="Cargo.toml" data-trunk-id="0" />
-        
     </head>
     <body>
         <script type="module">
             import init from './bevycube.js';
-            init();
+
+            // What does browser's decompression API support?
+            function getSupportedFormat() {
+                if (typeof DecompressionStream !== 'undefined') {
+                    try {
+                        new DecompressionStream('brotli');
+                        return { ext: '.br', format: 'brotli' };
+                    } catch (e) {}
+
+                    try {
+                        new DecompressionStream('gzip');
+                        return { ext: '.gz', format: 'gzip' };
+                    } catch (e) {}
+                }
+                // Fallback to raw if unsupported
+                return { ext: '', format: null };
+            }
+
+            async function run() {
+                const supported = getSupportedFormat();
+                let ext = supported.ext;
+                let format = supported.format;
+
+                console.log(`Preferred compression format: ${format || 'none (raw)'}`);
+
+                let response = await fetch(`./bevycube_bg.wasm${ext}`);
+
+                // If compressed file failed (not on server?), do raw instead
+                if (!response.ok && ext !== '') {
+                    console.warn(`Failed to fetch ${ext}, falling back to raw .wasm`);
+                    response = await fetch('./bevycube_bg.wasm');
+                    format = null;
+                }
+
+                if (!response.ok) throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+
+                let buffer;
+                if (format) {
+                    // Decompress on the fly
+                    const decompressedStream = response.body.pipeThrough(new DecompressionStream(format));
+                    buffer = await new Response(decompressedStream).arrayBuffer();
+                } else {
+                    // Read raw directly
+                    buffer = await response.arrayBuffer();
+                }
+
+                await init(buffer);
+                console.log("Bevy WebAssembly initialized successfully.");
+            }
+
+            run();
         </script>
     </body>
 </html>
